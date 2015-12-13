@@ -2,7 +2,7 @@ REST is the first and currently only available language to use the Collab.Center
 
 A quick navigation to specific REST docs is below.
 
-| Create | Edit | Delete | Misc. | 
+| Create | View | Edit | Misc. | 
 |-------------------|-----------------|--------------------|-------| 
-| [Create a document](https://github.com/Mulletfingers999/Collab.Center/wiki/REST:-Create-a-document) | [Edit a document](https://github.com/Mulletfingers999/Collab.Center/wiki/REST:-Edit-a-document) | [Delete a document](https://github.com/Mulletfingers999/Collab.Center/wiki/REST:-Delete-a-document) | (more to come) |
-| | [Edit document settings](https://github.com/Mulletfingers999/Collab.Center/wiki/REST:-Edit-document-settings) | |
+| [Create a document](https://github.com/Mulletfingers999/Collab.Center/wiki/REST:-Create-a-document) | [Get document text](https://github.com/Mulletfingers999/Collab.Center/wiki/REST:-Get-document-text) | [Edit a document](https://github.com/Mulletfingers999/Collab.Center/wiki/REST:-Edit-a-document) | [Delete a document](https://github.com/Mulletfingers999/Collab.Center/wiki/REST:-Delete-a-document) |
+|  | | [Edit document settings](https://github.com/Mulletfingers999/Collab.Center/wiki/REST:-Edit-document-settings) | |
